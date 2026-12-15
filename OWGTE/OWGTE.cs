@@ -10,7 +10,7 @@ namespace OWGTE
         {
             Instance = this;
             var api = ModHelper.Interaction.TryGetModApi<ILocalizationAPI>("xen.LocalizationUtility");
-            api.RegisterLanguage(this, "Google Translate", "GT.xml");
+            api.RegisterLanguage(this, "Jesus (SELECT THIS)", "GT.xml");
         }
     }
 }
