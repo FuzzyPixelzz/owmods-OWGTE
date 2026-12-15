@@ -11,7 +11,7 @@ on:
           type: boolean
 
 env:
-    PROJ_USERNAME: BlenderAddict
+    PROJ_USERNAME: FuzzyPixelzz
     PROJ_NAME: OWGTE
 
 jobs:
